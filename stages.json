@@ -8071,6 +8071,68 @@
     ]
   },
   {
+    "mapId": "ND038",
+    "type": "レジェンド０",
+    "chapterName": "わくわくハードワーク",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "ワンオペ荒野"
+      },
+      {
+        "stageId": 1,
+        "stageName": "暗がりオフィス"
+      },
+      {
+        "stageId": 2,
+        "stageName": "幻影休暇村"
+      },
+      {
+        "stageId": 3,
+        "stageName": "ザンギョー村"
+      },
+      {
+        "stageId": 4,
+        "stageName": "デスク下野営地"
+      },
+      {
+        "stageId": 5,
+        "stageName": "禁忌の連勤術"
+      }
+    ]
+  },
+  {
+    "mapId": "ND039",
+    "type": "レジェンド０",
+    "chapterName": "ブンガク山岳",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "プロローグ案内所"
+      },
+      {
+        "stageId": 1,
+        "stageName": "びんびんフラッグ"
+      },
+      {
+        "stageId": 2,
+        "stageName": "ご都合主義の泉"
+      },
+      {
+        "stageId": 3,
+        "stageName": "クライマックス広場"
+      },
+      {
+        "stageId": 4,
+        "stageName": "どんでん返しの坂"
+      },
+      {
+        "stageId": 5,
+        "stageName": "エンディングゲート"
+      }
+    ]
+  },
+  {
     "mapId": "S000",
     "type": "曜日ステージ",
     "chapterName": "月曜ステージ",
@@ -16267,6 +16329,131 @@
     ]
   },
   {
+    "mapId": "S437",
+    "type": "イベント",
+    "chapterName": "2026年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "春の思い出"
+      },
+      {
+        "stageId": 1,
+        "stageName": "夏の思い出"
+      },
+      {
+        "stageId": 2,
+        "stageName": "秋の思い出"
+      },
+      {
+        "stageId": 3,
+        "stageName": "冬の思い出"
+      }
+    ]
+  },
+  {
+    "mapId": "S438",
+    "type": "イベント",
+    "chapterName": "2026年最多出現敵ベスト５！",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "かろうじて5位"
+      },
+      {
+        "stageId": 1,
+        "stageName": "不動の4位"
+      },
+      {
+        "stageId": 2,
+        "stageName": "僅差で3位"
+      },
+      {
+        "stageId": 3,
+        "stageName": "くやしい2位"
+      },
+      {
+        "stageId": 4,
+        "stageName": "圧倒的な1位"
+      },
+      {
+        "stageId": 5,
+        "stageName": "出番なし"
+      }
+    ]
+  },
+  {
+    "mapId": "S439",
+    "type": "イベント",
+    "chapterName": "にゃんこチョコボックス",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "開ける・うれしい・おいしい"
+      }
+    ]
+  },
+  {
+    "mapId": "S440",
+    "type": "バレンタイン",
+    "chapterName": "にゃんこ大投票会場",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "「愛」に一票"
+      }
+    ]
+  },
+  {
+    "mapId": "S441",
+    "type": "バレンタイン",
+    "chapterName": "にゃんこ大投票会場",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "「お金」に一票"
+      }
+    ]
+  },
+  {
+    "mapId": "S442",
+    "type": "バレンタイン",
+    "chapterName": "にゃんこ大投票会場",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "「にゃんこ」に一票"
+      }
+    ]
+  },
+  {
+    "mapId": "S443",
+    "type": "春節",
+    "chapterName": "お祭りにゃんこ ～春節編～",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "太陰暦のお正月らしい"
+      },
+      {
+        "stageId": 1,
+        "stageName": "大玉花火でド派手にお祝い"
+      },
+      {
+        "stageId": 2,
+        "stageName": "大音量の爆竹で魔除け"
+      },
+      {
+        "stageId": 3,
+        "stageName": "赤い袋でお年玉ねだり"
+      },
+      {
+        "stageId": 4,
+        "stageName": "帰省で全国大移動"
+      }
+    ]
+  },
+  {
     "mapId": "B000",
     "type": "廃止ステージ",
     "chapterName": "進化の黄マタタビ",
@@ -19695,7 +19882,7 @@
   },
   {
     "mapId": "A041",
-    "type": "春節",
+    "type": "廃止ステージ",
     "chapterName": "お祭りにゃんこ ～春節編～",
     "stages": [
       {
@@ -22246,6 +22433,53 @@
       {
         "stageId": 9,
         "stageName": "見たことない請求額"
+      }
+    ]
+  },
+  {
+    "mapId": "A082",
+    "type": "記念ステージ",
+    "chapterName": "ことよろにゃ強襲！(ΦωΦ)",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "未年 Lv.1"
+      },
+      {
+        "stageId": 1,
+        "stageName": "未年 Lv.2"
+      },
+      {
+        "stageId": 2,
+        "stageName": "未年 Lv.3"
+      },
+      {
+        "stageId": 3,
+        "stageName": "未年 Lv.4"
+      },
+      {
+        "stageId": 4,
+        "stageName": "未年 Lv.5"
+      },
+      {
+        "stageId": 5,
+        "stageName": "未年 Lv.6"
+      },
+      {
+        "stageId": 6,
+        "stageName": "未年 Lv.7"
+      },
+      {
+        "stageId": 7,
+        "stageName": "未年 Lv.8"
+      },
+      {
+        "stageId": 8,
+        "stageName": "未年 Lv.9"
+      },
+      {
+        "stageId": 9,
+        "stageName": "未年 Lv.MAX"
       }
     ]
   },
@@ -32109,8 +32343,19 @@
   },
   {
     "mapId": "R038",
-    "type": "極ランキング",
+    "type": "上書きステージ",
     "chapterName": "極ランキングの間[超ダメージ]",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "闘争本能大会"
+      }
+    ]
+  },
+  {
+    "mapId": "R038",
+    "type": "極ランキング",
+    "chapterName": "極ランキングの間[めっぽう強い（攻）]",
     "stages": [
       {
         "stageId": 0,
@@ -32142,8 +32387,19 @@
   },
   {
     "mapId": "R040",
-    "type": "極ランキング",
+    "type": "上書きステージ",
     "chapterName": "極ランキングの間[鈍足]",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "闘争本能大会"
+      }
+    ]
+  },
+  {
+    "mapId": "R040",
+    "type": "極ランキング",
+    "chapterName": "極ランキングの間[ふっとばし]",
     "stages": [
       {
         "stageId": 0,
@@ -33298,6 +33554,60 @@
     "mapId": "SR029",
     "type": "コロシアム",
     "chapterName": "異次元コロシアム[生産スピード統一+1]",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "Round 1"
+      },
+      {
+        "stageId": 1,
+        "stageName": "Round 2"
+      },
+      {
+        "stageId": 2,
+        "stageName": "Round 3"
+      },
+      {
+        "stageId": 3,
+        "stageName": "Round 4"
+      },
+      {
+        "stageId": 4,
+        "stageName": "Round 5"
+      }
+    ]
+  },
+  {
+    "mapId": "SR030",
+    "type": "コロシアム",
+    "chapterName": "異次元コロシアム[超ハイスピード]",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "Round 1"
+      },
+      {
+        "stageId": 1,
+        "stageName": "Round 2"
+      },
+      {
+        "stageId": 2,
+        "stageName": "Round 3"
+      },
+      {
+        "stageId": 3,
+        "stageName": "Round 4"
+      },
+      {
+        "stageId": 4,
+        "stageName": "Round 5"
+      }
+    ]
+  },
+  {
+    "mapId": "SR031",
+    "type": "コロシアム",
+    "chapterName": "異次元コロシアム[セット割引 激レア]",
     "stages": [
       {
         "stageId": 0,
@@ -35207,6 +35517,94 @@
       {
         "stageId": 0,
         "stageName": "ボーナスステージ"
+      }
+    ]
+  },
+  {
+    "mapId": "E082",
+    "type": "イベント",
+    "chapterName": "2026年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "春の思い出 2ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E082",
+    "type": "イベント",
+    "chapterName": "2027年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 1,
+        "stageName": "夏の思い出 2ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E082",
+    "type": "イベント",
+    "chapterName": "2028年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 2,
+        "stageName": "秋の思い出 2ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E082",
+    "type": "イベント",
+    "chapterName": "2029年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 3,
+        "stageName": "冬の思い出 2ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E083",
+    "type": "イベント",
+    "chapterName": "2030年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 0,
+        "stageName": "春の思い出 3ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E083",
+    "type": "イベント",
+    "chapterName": "2031年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 1,
+        "stageName": "夏の思い出 3ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E083",
+    "type": "イベント",
+    "chapterName": "2032年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 2,
+        "stageName": "秋の思い出 3ページ目"
+      }
+    ]
+  },
+  {
+    "mapId": "E083",
+    "type": "イベント",
+    "chapterName": "2033年思い出アルバム",
+    "stages": [
+      {
+        "stageId": 3,
+        "stageName": "冬の思い出 3ページ目"
       }
     ]
   },
